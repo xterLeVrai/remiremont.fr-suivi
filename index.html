@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Refonte de remiremont.fr : suivi du projet</title>
+<style>
+:root{color-scheme:light}
+body{margin:0;font:1.0625rem/1.55 system-ui,sans-serif;color:#002651;background:#fff}
+header{background:#014876;color:#fff;padding:2rem 0}
+.w{width:min(100% - 2rem,56rem);margin:0 auto}
+h1{margin:0;font-size:clamp(1.6rem,4vw,2.3rem)}
+h2{color:#014876;margin-top:2.5rem}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;vertical-align:top;border-bottom:1px solid #cdd6e0;padding:.55rem .5rem}
+.etat{font-weight:700;white-space:nowrap}.ok{color:#1b6b34}.cours{color:#8a5200}.faire{color:#a3002e}
+a{color:#a3002e}
+figure{margin:1.5rem 0}img{max-width:100%;height:auto;border:1px solid #cdd6e0;border-radius:6px}
+figcaption{font-size:.95rem}
+.duo{display:flex;flex-wrap:wrap;gap:1.5rem;align-items:flex-start}.duo figure{flex:1 1 16rem;margin:0}
+footer{margin:3rem 0;font-size:.95rem}
+@media(max-width:600px){thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}tr,td{display:block}tr{border-bottom:1px solid #cdd6e0;padding:.6rem 0}td{border:0;padding:.1rem 0}}
+</style>
+</head>
+<body>
+<header><div class="w"><h1>Refonte de remiremont.fr</h1><p>Suivi du projet. Mise à jour du 25 décembre 2026.</p></div></header>
+<main class="w">
+<h2>Où en est-on</h2>
+<p>Une première version complète fonctionne sur un poste de test. Elle n’est pas encore hébergée : le site officiel reste <a href="https://www.remiremont.fr/">www.remiremont.fr</a>.</p>
+<h2>Avancement</h2>
+<table>
+<thead><tr><th scope="col">Étape</th><th scope="col">État</th><th scope="col">Détail</th></tr></thead>
+<tbody>
+<tr><td>Reprise des contenus</td><td class="etat ok">Fait</td><td>75 pages, 125 actualités, 1 561 médias et les documents téléchargeables. Adresses des pages conservées.</td></tr>
+<tr><td>Nouveau thème WordPress libre</td><td class="etat ok">Fait</td><td>Présentation proche de l’actuelle, sans extension payante.</td></tr>
+<tr><td>Rendez-vous carte d’identité et passeport</td><td class="etat ok">Testé</td><td>Parcours Synbird vérifié jusqu’au choix du créneau, sans réservation.</td></tr>
+<tr><td>Formulaires</td><td class="etat cours">À confirmer</td><td>Testés sans envoi réel de courriel. Destinataires à valider.</td></tr>
+<tr><td>Accessibilité</td><td class="etat cours">En cours</td><td>Contrôles automatiques et clavier faits. Audit RGAA non réalisé : le site n’est pas déclaré conforme.</td></tr>
+<tr><td>Description des images</td><td class="etat faire">À faire</td><td>Environ 220 images à décrire et quelques liens à préciser.</td></tr>
+<tr><td>Hébergement</td><td class="etat faire">À faire</td><td>Choix de l’hébergeur, nom de domaine, courriel, sauvegardes.</td></tr>
+<tr><td>Formation et mise en ligne</td><td class="etat faire">À faire</td><td>Prise en main par le service communication, actualisation des contenus, bascule.</td></tr>
+</tbody>
+</table>
+<h2>Aperçu</h2>
+<figure><img src="img/accueil.jpg" width="1100" height="688" alt="Page d’accueil de la nouvelle version : menu, photographie de la ville, message de bienvenue et bouton Découvrir."><figcaption>Accueil sur ordinateur</figcaption></figure>
+<div class="duo">
+<figure><img src="img/etat-civil.jpg" width="785" height="1100" alt="Page État civil : informations sur les cartes d’identité et passeports, boutons de prise de rendez-vous, adresse et horaires."><figcaption>Page État civil</figcaption></figure>
+<figure><img src="img/mobile.jpg" width="375" height="1400" alt="Accueil sur téléphone : services en ligne et actualités disposés en une colonne."><figcaption>Accueil sur téléphone</figcaption></figure>
+</div>
+<figure><img src="img/synbird.jpg" width="545" height="280" alt="Module de rendez-vous affichant un créneau le mardi 29 décembre à 10 h 30."><figcaption>Choix du créneau dans le module de rendez-vous (test du 25 décembre)</figcaption></figure>
+<footer>Ville de Remiremont. Page de travail, distincte du site officiel.</footer>
+</main>
+</body>
+</html>
